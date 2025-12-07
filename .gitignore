@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Local environment files
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE folders
+.idea/
+*.iml
+
+# Mac specific
+._*
+
+# Generated lockfiles (optional)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
